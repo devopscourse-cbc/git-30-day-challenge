@@ -17,3 +17,7 @@ target/
 # JetBrains IDE state
 .idea/
 .env.local
+
+# Ignore dist/ but keep the index.html entry point
+dist/*
+!dist/index.html
