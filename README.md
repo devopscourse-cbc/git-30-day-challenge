@@ -28,3 +28,5 @@ Another local edit.
 
 ## Day 11 note
 Today we learn rebasing.
+
+Second note for rebase-vs-merge comparison.
