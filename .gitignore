@@ -12,7 +12,6 @@ target/
 *.log
 
 # Environment overrides
-.env.local
 .env.*.local
 
 # JetBrains IDE state
