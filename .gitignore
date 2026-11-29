@@ -16,3 +16,4 @@ target/
 
 # JetBrains IDE state
 .idea/
+.env.local
