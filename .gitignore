@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Java
+target/
+
+# Logs
+*.log
+
+# Environment overrides
+.env.local
+.env.*.local
+
+# JetBrains IDE state
+.idea/
