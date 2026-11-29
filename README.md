@@ -21,3 +21,5 @@ Starting Day 11 we move into rebasing, interactive history editing, and hooks. D
 
 - TODO: flesh out the rebase example
 - TODO: decide which hooks to cover
+
+Added by teammate on Day 10.
