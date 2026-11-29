@@ -14,3 +14,10 @@ My hands-on Git exercises for the CBC 30-Day Challenge.
 - Opened and reviewed first PR
 
 See [CONTRIBUTING](CONTRIBUTING.md) for guidelines.
+
+## Phase 2 preview
+
+Starting Day 11 we move into rebasing, interactive history editing, and hooks. Draft notes below:
+
+- TODO: flesh out the rebase example
+- TODO: decide which hooks to cover
