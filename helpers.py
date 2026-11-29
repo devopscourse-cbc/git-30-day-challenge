@@ -5,4 +5,4 @@ def truncate(text, length):
     return text[:length] + "..." if len(text) > length else text
 
 def slugify(text):
-    return text.lower().replace(" ", "-").replace("_", "-")
+    return text.lower().strip().replace(" ", "-").replace("_", "-")
