@@ -7,3 +7,5 @@
 ## Known Issues
 - No error handling in app.py (fix planned for Day 09)
 - Tests do not cover edge cases
+
+## Day 10 local scratch
