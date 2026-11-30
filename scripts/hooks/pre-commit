@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# pre-commit: stop the commit when a staged line ends in a space or a tab.
+# git diff --cached --check looks only at the lines you staged.
+if ! git diff --cached --check; then
+    echo "" >&2
+    echo "Fix the lines above, run git add again, then commit." >&2
+    echo "To bypass (not recommended): git commit --no-verify" >&2
+    exit 1
+fi

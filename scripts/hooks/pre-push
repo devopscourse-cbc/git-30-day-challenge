@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# pre-push: every tracked Python file must compile before anything is sent.
+echo "pre-push: checking Python syntax..."
+for file in $(git ls-files '*.py'); do
+    if ! python3 -m py_compile "$file"; then
+        echo "" >&2
+        echo "Fix the syntax error and push again." >&2
+        echo "To bypass (not recommended): git push --no-verify" >&2
+        exit 1
+    fi
+done
+echo "pre-push: all tracked .py files compile. OK."

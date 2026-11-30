@@ -13,3 +13,9 @@ Follow the existing code style. Keep commit messages in the imperative mood
 
 ## Development setup
 Clone the repo and run `git status` to confirm setup.
+
+## Hooks setup (first-time)
+
+Run this once after cloning so your commits and pushes use our quality gates:
+
+    git config core.hooksPath scripts/hooks
