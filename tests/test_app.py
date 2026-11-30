@@ -1,4 +1,4 @@
-from app import greet, add
+from app import add, greet
 
 assert greet("Alice") == "Hello, Alice!"
 assert add(2, 3) == 5

@@ -1,4 +1,4 @@
-from utils import timestamp, format_name
+from utils import format_name, timestamp
 
 result = timestamp()
 assert isinstance(result, str)
