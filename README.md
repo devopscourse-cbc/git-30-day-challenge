@@ -30,3 +30,4 @@ Another local edit.
 Today we learn rebasing.
 
 Second note for rebase-vs-merge comparison.
+## Changelog
