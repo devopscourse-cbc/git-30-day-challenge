@@ -1,0 +1,6 @@
+# Who reviews what: a path pattern, then one or more GitHub accounts.
+# GitHub reads this file top to bottom, and the LAST matching line wins.
+*                        @devopscourse-cbc
+/docs/                   @devopscourse-cbc
+/.github/                @devopscourse-cbc
+/.pre-commit-config.yaml @devopscourse-cbc

@@ -1,21 +1,41 @@
-# Contributing
+# Contributing to git-30-day-challenge
 
-Thank you for contributing to the git-30-day-challenge project.
+## Branching
+- `main` is protected and always ready to release.
+- Work on a short-lived branch: `feature/<name>`, `fix/<name>` or `chore/<name>`.
+- Rebase onto `main` before you open a pull request.
 
-## Workflow
+## Commit messages
+- Conventional Commits: `feat:`, `fix:`, `docs:`, `chore:`, `ci:`, `test:`, `refactor:`.
+- A commit-msg hook refuses any other message.
 
-1. Create a feature branch from main: `git switch -c feature/<short-name>`
-2. Make focused commits (one logical change per commit)
-3. Push the branch and open a pull request
+## Pre-commit
+Install the tool once (`sudo apt install pre-commit`), then run in your clone:
 
-Follow the existing code style. Keep commit messages in the imperative mood
-("Add multiply function", not "Added multiply function").
+    pre-commit install
+    pre-commit install --hook-type commit-msg
 
-## Development setup
-Clone the repo and run `git status` to confirm setup.
+Each commit then runs whitespace and end-of-file fixes, YAML and merge-marker
+checks, a 500 KB file limit, a private-key check, gitleaks, ruff and ruff-format.
 
-## Hooks setup (first-time)
+## Signed commits
+Every commit on `main` is signed with an SSH key; setup is in `docs/SIGNING.md`.
+`git log --format='%h %G? %s'` prints `G` for a good signature.
 
-Run this once after cloning so your commits and pushes use our quality gates:
+## Pull requests
+- Open a pull request into `main`. The `precommit` check must pass.
+- One approving review is required, from the code owner in `.github/CODEOWNERS`.
+- Resolve every review conversation before merging.
+- Keep history linear: no merge commits on `main`.
+- Force pushes to `main` and deleting `main` are refused for everyone.
+- The owner can bypass the review rule; GitHub then prints "Bypassed rule violations".
 
-    git config core.hooksPath scripts/hooks
+## Releases
+- Versions follow SemVer, MAJOR.MINOR.PATCH: a breaking change raises MAJOR,
+  a new feature raises MINOR, a fix raises PATCH.
+- Release tags are annotated and signed: `git tag -s vX.Y.Z -m "release vX.Y.Z"`.
+- Never move or delete a tag after it is pushed.
+- Release notes: `gh release create vX.Y.Z --generate-notes`.
+
+## Disaster recovery
+Step-by-step playbooks are in `docs/RECOVERY.md`.
