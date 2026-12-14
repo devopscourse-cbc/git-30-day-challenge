@@ -1,7 +1,7 @@
 # Git 30-Day Challenge
 
 ![Git](https://img.shields.io/badge/Git-2.43.x-orange)
-![Progress](https://img.shields.io/badge/Day-07%2F30-brightgreen)
+![Progress](https://img.shields.io/badge/Day-30%2F30-brightgreen)
 
 My hands-on Git exercises for the CBC 30-Day Challenge.
 
